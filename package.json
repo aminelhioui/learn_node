@@ -1,0 +1,19 @@
+{
+  "name": "check_node",
+  "version": "1.0.0",
+  "description": "checkpoint node",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "med amine",
+  "type": "commonjs",
+  "main": "server",
+  "scripts": {
+    "test": "npm node"
+  },
+  "dependencies": {
+    "generate-password": "^1.7.1",
+    "nodemailer": "^7.0.11"
+  }
+}
